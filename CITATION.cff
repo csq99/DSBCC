@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "DSBCC: Reproducible input-window audits for code models"
+message: "Please cite the associated manuscript and this artifact."
+type: software
+authors:
+  - name: "DSBCC contributors"
+date-released: 2026-12-14
+repository-code: "https://github.com/csq99/DSBCC"
+license: MIT
+abstract: "Code and compact aggregate outputs for auditing exact input collisions and fixed-window policies in program classification and clone detection."

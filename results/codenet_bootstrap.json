@@ -1,0 +1,142 @@
+{
+  "n_test_rows": 18042,
+  "classes": 1000,
+  "seeds": [
+    42,
+    123,
+    2025
+  ],
+  "bootstrap_replicates": 5000,
+  "bootstrap_unit": "test row, paired across all models and seeds",
+  "seed_aggregation": "mean of the three seed-specific metric differences per resample",
+  "model_metrics_by_seed": {
+    "DeepSeek": [
+      {
+        "seed": 42,
+        "accuracy": 0.9105420685068174,
+        "macro_f1": 0.924853950793359
+      },
+      {
+        "seed": 123,
+        "accuracy": 0.9107083471898902,
+        "macro_f1": 0.9222377208230741
+      },
+      {
+        "seed": 2025,
+        "accuracy": 0.9102095111406717,
+        "macro_f1": 0.9228898571784848
+      }
+    ],
+    "Qwen2.5-Math": [
+      {
+        "seed": 42,
+        "accuracy": 0.9072719210730518,
+        "macro_f1": 0.9171075381441313
+      },
+      {
+        "seed": 123,
+        "accuracy": 0.9082695931714887,
+        "macro_f1": 0.9192804234876755
+      },
+      {
+        "seed": 2025,
+        "accuracy": 0.9071056423899789,
+        "macro_f1": 0.9219269921792648
+      }
+    ],
+    "Qwen2.5-Coder": [
+      {
+        "seed": 42,
+        "accuracy": 0.9063851014299966,
+        "macro_f1": 0.915007629960058
+      },
+      {
+        "seed": 123,
+        "accuracy": 0.902228134353176,
+        "macro_f1": 0.9119078388279763
+      },
+      {
+        "seed": 2025,
+        "accuracy": 0.9055537080146325,
+        "macro_f1": 0.9163259392672756
+      }
+    ]
+  },
+  "comparisons": {
+    "Qwen2.5-Math": {
+      "observed_mean_accuracy_difference": 0.002937590067619992,
+      "accuracy_difference_95pct_ci": [
+        0.0017182130584192379,
+        0.004175442486051062
+      ],
+      "accuracy_difference_97_5pct_ci_bonferroni_two_comparisons": [
+        0.0015519343753464157,
+        0.004323245759893605
+      ],
+      "observed_mean_macro_f1_difference": 0.003888858327948793,
+      "macro_f1_difference_95pct_ci": [
+        0.002657222630655175,
+        0.005369164812477782
+      ],
+      "macro_f1_difference_97_5pct_ci_bonferroni_two_comparisons": [
+        0.002492875817555195,
+        0.005543268387657385
+      ],
+      "seed_level_differences": [
+        {
+          "seed": 42,
+          "accuracy": 0.0032701474337656355,
+          "macro_f1": 0.0077464126492277074
+        },
+        {
+          "seed": 123,
+          "accuracy": 0.0024387540184015455,
+          "macro_f1": 0.002957297335398623
+        },
+        {
+          "seed": 2025,
+          "accuracy": 0.0031038687506927953,
+          "macro_f1": 0.0009628649992200478
+        }
+      ]
+    },
+    "Qwen2.5-Coder": {
+      "observed_mean_accuracy_difference": 0.0057643276798580905,
+      "accuracy_difference_95pct_ci": [
+        0.004360196578354181,
+        0.007186934190592316
+      ],
+      "accuracy_difference_97_5pct_ci_bonferroni_two_comparisons": [
+        0.004175442486051062,
+        0.007427114510586382
+      ],
+      "observed_mean_macro_f1_difference": 0.008913373579869321,
+      "macro_f1_difference_95pct_ci": [
+        0.007571348475388873,
+        0.010694264089368351
+      ],
+      "macro_f1_difference_97_5pct_ci_bonferroni_two_comparisons": [
+        0.007307724285175158,
+        0.010920055061260642
+      ],
+      "seed_level_differences": [
+        {
+          "seed": 42,
+          "accuracy": 0.004156967076820783,
+          "macro_f1": 0.009846320833300948
+        },
+        {
+          "seed": 123,
+          "accuracy": 0.008480212836714296,
+          "macro_f1": 0.010329881995097767
+        },
+        {
+          "seed": 2025,
+          "accuracy": 0.004655803126039193,
+          "macro_f1": 0.006563917911209249
+        }
+      ]
+    }
+  },
+  "interpretation": "Exploratory sample-level uncertainty on this fixed test set; seed variation is reported separately and is not replaced by bootstrap resampling."
+}
