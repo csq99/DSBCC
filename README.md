@@ -4,7 +4,7 @@ This repository contains the code and compact aggregate outputs used in the manu
 
 > **When Different Programs Look Identical: Input Truncation in Program Classification and Clone Detection**
 
-The artifact audits exact token-input collisions, evaluates fixed-checkpoint window policies, and summarizes the CodeNet and BigCloneBench follow-up analyses. It does **not** redistribute model weights, benchmark archives, private credentials, or the original source-code corpora.
+The artifact audits exact token-input collisions, evaluates fixed-checkpoint window policies, and summarizes the CodeNet and BigCloneBench follow-up analyses. The new artifact files do not add model weights, private credentials, or large intermediate tensors. The repository also contains legacy files from earlier uploads. Verify the licensing and provenance of those files before redistribution.
 
 ## Repository layout
 
@@ -25,7 +25,7 @@ source .venv/bin/activate       # Windows: .venv\\Scripts\\activate
 pip install -r requirements.txt
 ```
 
-The training scripts additionally require a CUDA-enabled PyTorch installation and local model checkpoints. Download the official POJ-104, Project CodeNet, and CodeXGLUE BigCloneBench files from their original sources, then configure local paths in a private environment file. The repository intentionally contains no dataset paths that point to the authors' machines.
+The training scripts additionally require a CUDA-enabled PyTorch installation and local model checkpoints. Download the official POJ-104, Project CodeNet, and CodeXGLUE BigCloneBench files from their original sources, then configure local paths in a private environment file. The new artifact scripts intentionally contain no dataset paths that point to the authors' machines. Legacy scripts and files from earlier uploads are retained separately for continuity.
 
 ## Reproduction order
 
@@ -44,3 +44,4 @@ Please cite the manuscript when using the artifact. The current author and fundi
 ## License
 
 The original scripts are released under the MIT License. Third-party datasets, model checkpoints, and tokenizer files remain under their own licenses and terms.
+
